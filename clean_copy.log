@@ -1,0 +1,8 @@
+witness [108, 126, 162, 167, 173, 180, 186, 203, 209, 221, 222]: 11 elements, max 222, non-dividing by brute-force subset check
+hence T_11 <= 222 and F(222) >= 11
+negative controls rejected as expected
+small-case controls F(7)=3, F(10)=4 match OEIS A068063
+PASS
+DP verifier: [108, 126, 162, 167, 173, 180, 186, 203, 209, 221, 222] non-dividing; controls pass; published 9-set reproduced
+PASS
+ALL PASS

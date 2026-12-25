@@ -1,0 +1,19 @@
+Search runs 2026-12-25, all with nice -n 10, shared-CPU throttled.
+Program: search.c (randomised greedy + remove-and-refill local search).
+Compile: gcc -O2 -o search search.c
+
+$ timeout 90 ./search 249 31337
+restart 90 witness max 247: 126 144 150 175 198 199 205 216 222 229 247
+(timed out)
+
+$ timeout 55 ./search 240 777
+restart 477 witness max 229: 108 126 162 175 180 187 193 205 210 228 229
+(timed out; a following M=235 seed 888 run found nothing in 55 s)
+
+$ timeout 50 ./search 228 111
+restart 511 witness max 222: 108 126 162 167 173 180 186 203 209 221 222
+restart 707 witness max 222: 112 133 152 161 168 194 196 201 215 217 222
+(timed out; a following M=224 seed 222 run found max 223)
+
+Witness packaged: the max-222 set above. No exhaustive lower-bound
+search attempted; exact T_11 not claimed.
