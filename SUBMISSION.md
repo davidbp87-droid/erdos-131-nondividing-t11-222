@@ -1,5 +1,8 @@
 # Submission — Erdős Problem 131 (partial finite result)
 
+> **Correction / citation update (2026-12-26).** Citation correction (submission nnww7c): the lower bound 156 should cite OEIS A068063, whose b-file goes to n=155. Any novelty wording for that lower bound is withdrawn; credit the OEIS b-file as the prior source. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 Repository: https://github.com/davidbp87-droid/erdos-131-nondividing-t11-222
 
 Claim: the set {108, 126, 162, 167, 173, 180, 186, 203, 209, 221, 222}

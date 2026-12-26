@@ -1,5 +1,8 @@
 # Erdős Problem #131 — an 11-element non-dividing set with maximum 222
 
+> **Correction / citation update (2026-12-26).** Citation correction (submission nnww7c): the lower bound 156 should cite OEIS A068063, whose b-file goes to n=155. Any novelty wording for that lower bound is withdrawn; credit the OEIS b-file as the prior source. This correction supersedes any contrary novelty, priority, sharpness or wording claim anywhere below in this package. Signed: David Balsa <davidbp87@gmail.com>. Consent to publish: yes. AI disclosure: prepared with Muse Spark 1.3; David Balsa did not personally check this work. No peer review. Finite partial result only — not a complete solution and not prize-eligible.
+
+
 **Finite partial result only.** This does not determine the growth order of
 F(N), does not solve Erdős #131, and is not prize-eligible (no prize found).
 
